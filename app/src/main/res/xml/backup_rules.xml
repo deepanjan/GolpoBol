@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Include user preferences and reading progress -->
+    <include domain="database" path="bookreader.db" />
+    
+    <!-- Include downloaded voice models -->
+    <include domain="file" path="piper_models" />
+    
+    <!-- Exclude temporary files and cache -->
+    <exclude domain="file" path="cache" />
+    <exclude domain="file" path="tmp" />
+</full-backup-content>

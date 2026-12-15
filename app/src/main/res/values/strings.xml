@@ -1,0 +1,106 @@
+<resources>
+    <string name="app_name">Golpo Bol</string>
+    
+    <!-- Gallery -->
+    <string name="library_title">My Library</string>
+    <string name="add_book">Add Book</string>
+    <string name="search_hint">Search books...</string>
+    <string name="sort_by">Sort by</string>
+    <string name="filter_by">Filter by</string>
+    <string name="empty_library_title">Your library is empty</string>
+    <string name="empty_library_subtitle">Add your first book to start reading</string>
+    <string name="book_format_epub">EPUB</string>
+    <string name="book_format_pdf">PDF</string>
+    <string name="book_format_txt">TXT</string>
+    <string name="book_format_mobi">MOBI</string>
+    
+    <!-- Reader -->
+    <string name="reading_now">Reading now</string>
+    <string name="chapter">Chapter</string>
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="stop">Stop</string>
+    <string name="previous_sentence">Previous sentence</string>
+    <string name="next_sentence">Next sentence</string>
+    <string name="speed">Speed</string>
+    <string name="sleep_timer">Sleep timer</string>
+    <string name="sleep_timer_off">Off</string>
+    <string name="sleep_timer_end_chapter">End of chapter</string>
+    
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="reading_settings">Reading</string>
+    <string name="appearance_settings">Appearance</string>
+    <string name="voice_settings">Voice &amp; Narration</string>
+    <string name="highlight_settings">Highlighting</string>
+    <string name="playback_settings">Playback</string>
+    <string name="library_settings">Library</string>
+    <string name="about_settings">About</string>
+    
+    <string name="font_size">Font Size</string>
+    <string name="line_spacing">Line Spacing</string>
+    <string name="margins">Margins</string>
+    <string name="text_alignment">Text Alignment</string>
+    <string name="hyphenation">Hyphenation</string>
+    <string name="theme">Theme</string>
+    <string name="font_family">Font Family</string>
+    <string name="default_voice">Default Voice</string>
+    <string name="tts_engine">TTS Engine</string>
+    <string name="advanced_voice_settings">Advanced Voice Settings</string>
+    <string name="highlight_mode">Highlight Mode</string>
+    <string name="highlight_color">Highlight Color</string>
+    <string name="auto_scroll">Auto-scroll</string>
+    <string name="background_playback">Background Playback</string>
+    <string name="lock_screen_controls">Lock Screen Controls</string>
+    <string name="two_page_mode">Two-Page Mode (Landscape)</string>
+    <string name="reading_statistics">Reading Statistics</string>
+    <string name="storage">Storage</string>
+    
+    <string name="version">Version</string>
+    <string name="open_source_licenses">Open Source Licenses</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="report_issue">Report an Issue</string>
+    
+    <!-- Themes -->
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_sepia">Sepia</string>
+    <string name="theme_system">System Default</string>
+    
+    <!-- Highlight modes -->
+    <string name="highlight_none">None</string>
+    <string name="highlight_word">Word</string>
+    <string name="highlight_sentence">Sentence</string>
+    <string name="highlight_paragraph">Paragraph</string>
+    
+    <!-- Sleep timer options -->
+    <string name="timer_10_min">10 minutes</string>
+    <string name="timer_20_min">20 minutes</string>
+    <string name="timer_30_min">30 minutes</string>
+    <string name="timer_45_min">45 minutes</string>
+    <string name="timer_60_min">60 minutes</string>
+    
+    <!-- TTS Providers -->
+    <string name="tts_piper">On-device (Piper)</string>
+    <string name="tts_system">Android System</string>
+    <string name="tts_elevenlabs">ElevenLabs (Cloud)</string>
+    <string name="tts_edge">Edge TTS (Cloud)</string>
+    
+    <!-- Errors -->
+    <string name="error_loading_book">Failed to load book</string>
+    <string name="error_parsing_book">Failed to parse book</string>
+    <string name="error_tts_not_ready">TTS engine not ready</string>
+    <string name="error_storage_full">Not enough storage space</string>
+    <string name="error_permission_denied">Storage permission denied</string>
+    
+    <!-- Accessibility -->
+    <string name="a11y_book_cover">Cover of %s by %s</string>
+    <string name="a11y_play">Play narration</string>
+    <string name="a11y_pause">Pause narration</string>
+    <string name="a11y_stop">Stop narration</string>
+    <string name="a11y_next">Next sentence</string>
+    <string name="a11y_previous">Previous sentence</string>
+    <string name="a11y_speed">Adjust narration speed</string>
+    <string name="a11y_current_sentence">Currently reading sentence %d of %d</string>
+    <string name="a11y_progress">Reading progress %d percent</string>
+</resources>

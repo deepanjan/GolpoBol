@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Placeholder artwork for books without a cover.
+    Compose's painterResource() only accepts vector drawables or raster images,
+    so this has to stay a <vector> (a <layer-list> crashes at runtime).
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- outer cover -->
+    <path
+        android:fillColor="#8B6914"
+        android:pathData="M0,0h108v108h-108z" />
+
+    <!-- inner board -->
+    <path
+        android:fillColor="#5D4E37"
+        android:pathData="M14,10h80v88h-80z" />
+
+    <!-- spine -->
+    <path
+        android:fillColor="#6E5524"
+        android:pathData="M14,10h10v88h-10z" />
+
+    <!-- title lines -->
+    <path
+        android:fillColor="#3E3220"
+        android:pathData="M34,30h50v6h-50z" />
+    <path
+        android:fillColor="#3E3220"
+        android:pathData="M34,42h42v6h-42z" />
+    <path
+        android:fillColor="#3E3220"
+        android:pathData="M34,54h34v6h-34z" />
+
+    <!-- small ornament -->
+    <path
+        android:fillColor="#C9A227"
+        android:pathData="M34,72h18v18h-18z" />
+</vector>

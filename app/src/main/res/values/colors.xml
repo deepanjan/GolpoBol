@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paper theme -->
+    <color name="book_paper">#FDF6E3</color>
+    <color name="book_paper_dark">#F3E7C8</color>
+    <color name="book_ink">#2B2118</color>
+    <color name="book_ink_light">#6B5B48</color>
+
+    <!-- Dark parchment theme -->
+    <color name="book_parchment_dark">#1C1812</color>
+    <color name="book_parchment_dark_surface">#272117</color>
+
+    <!-- Accents -->
+    <color name="book_gold">#8B6914</color>
+    <color name="book_gold_light">#C9A227</color>
+    <color name="book_sepia">#F4ECD8</color>
+
+    <!-- Launcher icon -->
+    <color name="ic_launcher_background">#FDF6E3</color>
+</resources>

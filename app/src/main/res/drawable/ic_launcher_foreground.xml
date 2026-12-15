@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Open book -->
+    <group android:translateX="18" android:translateY="26">
+        <!-- Left page -->
+        <path
+            android:fillColor="#8B6914"
+            android:pathData="M36,4 C29,1 20,1 13,3 L13,48 C20,46 29,46 36,49 Z" />
+        <!-- Right page -->
+        <path
+            android:fillColor="#B8860B"
+            android:pathData="M36,4 C43,1 52,1 59,3 L59,48 C52,46 43,46 36,49 Z" />
+        <!-- Spine -->
+        <path
+            android:fillColor="#6B4F0F"
+            android:pathData="M34.4,4 L37.6,4 L37.6,49 L34.4,49 Z" />
+        <!-- Page highlights -->
+        <path
+            android:fillColor="#FDF6E3"
+            android:pathData="M17,10 C22,9 28,9 32,10.5 L32,15 C28,13.5 22,13.5 17,14.5 Z" />
+        <path
+            android:fillColor="#FDF6E3"
+            android:pathData="M40,10.5 C44,9 50,9 55,10 L55,14.5 C50,13.5 44,13.5 40,15 Z" />
+        <path
+            android:fillColor="#FDF6E3"
+            android:pathData="M17,20 C22,19 28,19 32,20.5 L32,24.5 C28,23 22,23 17,24 Z" />
+        <path
+            android:fillColor="#FDF6E3"
+            android:pathData="M40,20.5 C44,19 50,19 55,20 L55,24 C50,23 44,23 40,24.5 Z" />
+    </group>
+</vector>

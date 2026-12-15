@@ -1,0 +1,29 @@
+# Normalise line endings for text files, keep binaries untouched.
+* text=auto
+
+*.kt       text diff=kotlin
+*.kts      text diff=kotlin
+*.xml      text
+*.json     text
+*.md       text
+*.txt      text
+*.properties text
+*.pro      text
+*.cfg      text
+
+*.ttf      binary
+*.otf      binary
+*.onnx     binary
+*.aar      binary
+*.jar      binary
+*.keystore binary
+*.png      binary
+*.jpg      binary
+*.jpeg     binary
+*.webp     binary
+*.so       binary
+
+# The voice model and the native runtime are large binaries - keep them out of
+# the language statistics and out of the diff.
+app/libs/*.aar              -diff -merge linguist-generated=true
+app/src/main/assets/tts-models/**  -diff -merge linguist-generated=true

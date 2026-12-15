@@ -1,0 +1,51 @@
+# Built by Gradle / Android Studio
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Android build output
+app/build/
+build/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+bin/
+gen/
+out/
+
+# Keystores / secrets
+*.jks
+*.keystore
+google-services.json
+secrets.properties
+
+# Logs
+*.log
+
+# Internal planning / handoff notes - they contain machine specific paths and
+# are not part of the published project. The useful parts live in README.md.
+NOTES.md
+BOOK_READING_APP_PLAN.md
+IMPLEMENTATION_SUMMARY.md
+QUICK_START.md
+
+# Test books and other copyrighted material must never be committed
+*.epub
+*.mobi
+*.azw3
+*.fb2
+*.cbz
+*.cbr
+
+# Temporary files created while testing
+/tmp/
+test-artifacts/
