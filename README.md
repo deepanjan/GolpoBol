@@ -95,9 +95,35 @@ follow-along scrolling, background playback and lock-screen controls.
 
 ## 📦 Getting the app
 
-Grab the APK from the
-[Releases](https://github.com/deepanjan/GolpoBol/releases) page, or build it
-yourself:
+### ⬇️ Download the APK
+
+<p align="center">
+  <a href="https://github.com/deepanjan/GolpoBol/releases/download/v0.1.0/GolpoBol-v0.1.0-debug.apk">
+    <img alt="Download the Golpo Bol APK" src="https://img.shields.io/badge/%E2%86%99%20Download%20APK%20(v0.1.0)-2E7D32?style=for-the-badge&logo=android">
+  </a>
+  <a href="https://github.com/deepanjan/GolpoBol/releases">
+    <img alt="All releases" src="https://img.shields.io/badge/all%20releases-1976D2?style=for-the-badge">
+  </a>
+  <img alt="Android 7.0+" src="https://img.shields.io/badge/Android-7.0%2B-3DDC84?style=for-the-badge&logo=android">
+</p>
+
+**➡️ Direct download:**
+[GolpoBol-v0.1.0-debug.apk](https://github.com/deepanjan/GolpoBol/releases/download/v0.1.0/GolpoBol-v0.1.0-debug.apk)
+— Android 7.0 (API 24) or newer, arm64-v8a / armeabi-v7a.
+
+* The APK is signed with the Android **debug key**, so it installs straight
+  from the browser — allow *"install from unknown sources"* when Android asks.
+* Verify the download against the checksum:
+
+  ```text
+  SHA-256  C7C2D30F8632B9A2A9E0DADA2634298F48CAE5C27C2E3D15665D4DFC5BC1D5F4
+  ```
+
+* Every future release is **built automatically by GitHub Actions** and
+  attached to the [Releases page](https://github.com/deepanjan/GolpoBol/releases),
+  so the newest APK is always there.
+
+### 🔨 Build it yourself
 
 ```bash
 git clone https://github.com/deepanjan/GolpoBol.git
